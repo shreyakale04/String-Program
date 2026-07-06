@@ -11,7 +11,7 @@ public class ReverseVowels {
 		
 		while(left<right){
 			
-			while(left<right && !isVowel(arr[left])){
+			while(left < right && !isVowel(arr[left])){
 				left++;
 			}
 			
