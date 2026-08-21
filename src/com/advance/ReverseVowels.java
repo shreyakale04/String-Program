@@ -18,7 +18,7 @@ public class ReverseVowels {
 			 while (left < right && !isVowel(arr[right])) {
 	                right--;
 	            }
-
+         
 	            char temp = arr[left];
 	            arr[left] = arr[right];
 	            arr[right] = temp;
